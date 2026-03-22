@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Blank Mind</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <nav>
+        <a href="#home" class="logo">The Blank Mind</a>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#game">Play</a></li>
+            <li><a href="forumpage.html">Forum</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <div class="hero-content">
+            <h1>Helping little minds understand big feelings.</h1>
+            <p>A gentle approach to social-emotional learning, designed for toddlers and the parents who guide them.</p>
+            <a href="#game" class="cta-button">Start exploring</a>
+        </div>
+        <div class="hero-image">
+            <!-- Replace with your photo: <img src="your-photo.jpg" alt="Parent and child" class="hero-photo"> -->
+            <img src="happy_fam.jpg" alt="Parent and child sharing a joyful moment" class="hero-photo">
+        </div>
+    </section>
+
+    <section id="about">
+        <p class="section-label">About SEL</p>
+        <h2>Why emotional learning matters</h2>
+        <p class="section-intro">Social and emotional learning helps young children understand and manage their
+            emotions, develop empathy, and build meaningful relationships.</p>
+
+        <div class="about-grid">
+            <div class="about-card">
+                <h3>What is SEL?</h3>
+                <p>SEL teaches children to recognize their emotions and develop emotional intelligence—skills that form
+                    the foundation for lifelong wellbeing.</p>
+            </div>
+            <div class="about-card">
+                <h3>Why it matters</h3>
+                <p>Research shows that children who develop strong social-emotional skills are more likely to thrive in
+                    school, relationships, and life.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="game">
+        <div class="game-container">
+            <p class="section-label">Interactive</p>
+            <h2>Emotion matching</h2>
+            <p class="section-intro">Help your child recognize emotions by matching faces to feelings.</p>
+
+            <div id="face-container">
+                <span id="face-emoji">🙂</span>
+            </div>
+
+            <div id="buttons">
+                <button class="emotion-btn" onclick="checkEmotion('happy')">😊 Happy</button>
+                <button class="emotion-btn" onclick="checkEmotion('sad')">😢 Sad</button>
+                <button class="emotion-btn" onclick="checkEmotion('angry')">😠 Angry</button>
+                <button class="emotion-btn" onclick="checkEmotion('surprised')">😮 Surprised</button>
+            </div>
+
+            <div id="feedback"></div>
+
+            <div id="stats">
+                <p>Time<span id="time">30</span></p>
+                <p>Score<span id="score">0</span></p>
+            </div>
+
+            <button id="start-button" onclick="startGame()">Begin</button>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact-info">
+            <p class="section-label">Contact</p>
+            <h2>Get in touch</h2>
+            <p>Have questions about emotional learning or want to learn more about our approach? We'd love to hear from
+                you.</p>
+        </div>
+        <form id="contact-form">
+            <label for="name">Name</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message"></textarea>
+
+            <button type="submit">Send message</button>
+        </form>
+    </section>
+
+    <footer>
+        <a href="#home" class="logo">The Blank Mind</a>
+        <div>
+            <a href="forumpage.html">Parent Forum</a>
+            <a href="#">Privacy</a>
+            <span>© 2024</span>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
